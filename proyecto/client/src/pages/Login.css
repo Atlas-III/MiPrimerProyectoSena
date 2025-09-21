@@ -1,0 +1,141 @@
+/* Contenedor principal */
+.login-container {
+    display: flex;
+    justify-content: center;  
+    align-items: center;      
+    height: 100vh;            
+    gap: 3rem;                
+}
+
+/* Logo */
+.login-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.login-logo img {
+    max-width: 320px;   
+    border-radius: 50%; 
+    border: 2px solid black;
+}
+
+/* Formulario */
+.login-form {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    color: black;
+    background: #d9d9d9;
+    padding: 40px;
+    border: 2px solid black;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    width: 350px;   
+}
+
+/* Título */
+.login-form h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Campos */
+.login-form label {
+    font-size: 25px;
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+}
+.login-form input {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 16px;
+    width: 100%;
+    background: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 2px solid black;
+    border-radius: 20px;
+}
+
+/* Botones */
+.btn-login,
+.btn-register {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-login {
+    background: black;
+    color: white;
+}
+.btn-login:hover {
+    background: #333;
+}
+
+.btn-register {
+    background: #fff;
+    border: 2px solid black;
+    color: black;
+}
+.btn-register:hover {
+    background: #ddd;
+}
+
+.btn-forgot {
+    margin-top: 10px;
+    background: none;
+    border: none;
+    color: #007bff;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.btn-forgot:hover {
+    color: #0056b3;
+}
+
+/* Contenedor de input + botón */
+.password-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.password-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.password-wrapper input {
+    width: 100%;
+    padding-right: 40px; 
+    box-sizing: border-box;
+}
+
+.show-password-btn {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-70%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    color: #555;
+}
+
+.show-password-btn:hover {
+    color: #000;
+}

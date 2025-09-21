@@ -1,0 +1,8 @@
+PORT=4000
+MONGO_URI=mongodb://localhost:27017/proyectoDB
+JWT_SECRET=D3l1c14sS3cr3t
+
+EMAIL_USER=gomezgutierrezdani67@gmail.com
+EMAIL_PASS=tqlt azzu gmfp clgp
+node_modules
+.env
